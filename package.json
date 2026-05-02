@@ -5,6 +5,14 @@
   "icon": "icon.ico",
   "version": "1.1.0",
   "publisher": "jhernandez",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jhernandez-m/dystopian-sunset-vscode-theme"
+  },
+  "homepage": "https://github.com/jhernandez-m/dystopian-sunset-vscode-theme/blob/main/README.md",
+  "bugs": {
+    "url": "https://github.com/jhernandez-m/dystopian-sunset-vscode-theme/issues"
+  },
   "engines": {
     "vscode": "^1.85.0"
   },
@@ -19,4 +27,3 @@
     ]
   }
 }
-
