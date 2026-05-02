@@ -1,0 +1,22 @@
+{
+  "name": "dystopian-sunset",
+  "displayName": "Dystopian Sunset",
+  "description": "Tema oscuro con acento naranja neón y paleta atardecer distópico",
+  "icon": "icon.ico",
+  "version": "1.1.0",
+  "publisher": "jhernandez",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dystopian Sunset",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dystopian-sunset-theme.json"
+      }
+    ]
+  }
+}
+
